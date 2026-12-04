@@ -52,6 +52,8 @@ basicTarget/             Minimal Spark AR marker-tracking project
 docs/                    Images used in this README
 ```
 
-## Credits
+## Licence and credits
+
+Code by Sam Rees is [MIT](LICENSE) licensed; tutorials and photos are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Some files are by other people and keep their own licences, credited in [CREDITS.md](CREDITS.md).
 
 Made by Sam Rees during the Pollinator residency at the JRC Makerspace, EU Science Hub, 2021.
