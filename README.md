@@ -1,16 +1,57 @@
 # PollinatorProjects
 
+Low-cost, DIY tools for recording pollinators in the field, made during a remote residency at the **EU Science Hub JRC Makerspace** (Milan, Italy) in 2021.
 
+There are three projects. Each has a step-by-step PDF tutorial in this repo.
 
-This repo documents a series of experiments with pollinator recording made as part of 
-a remote residency at the EU Science Hub JRC Makerspace in Milan, Italy.
+| Project | What it does | Tutorial |
+|---|---|---|
+| Phone camera trap | Uses a phone as a webcam and grabs a photo whenever an insect moves on a flower | [PHONE CAMERA TRAP TUTORIAL.pdf](PHONE%20CAMERA%20TRAP%20TUTORIAL.pdf) |
+| CO₂ knock-out pot | Briefly sedates a caught insect with CO₂ so it can be photographed and identified, then released | [BUILDING A CO2 KNOCK-OUT POT FOR INSECTS.pdf](BUILDING%20A%20CO2%20KNOCK-OUT%20POT%20FOR%20INSECTS.pdf) |
+| AR with biological recording | Uses a tiny printed marker beside a pollinator to trigger augmented reality on a phone | [BASIC AUGMENTED REALITY WITH BIOLOGICAL RECORDING.pdf](BASIC%20AUGMENTED%20REALITY%20WITH%20BIOLOGICAL%20RECORDING.pdf) |
 
-The three projects are:
+---
 
-- Augmented reality with pollinator recording
+## 1. Phone camera trap
 
-- Phone based camera traps for pollinators
+<img src="docs/camera-trap-setup.jpg" width="48%"> <img src="docs/camera-trap-capture.jpg" width="48%">
 
-- CO2 knock-out-pots for pollinators
+A phone on a tripod points at a flower and streams to a laptop as a webcam. A Processing sketch ([`phoneCameraTrap.pde`](phoneCameraTrap.pde)) compares each frame with the last and saves a frame when enough pixels change, so you get photos of visitors without standing over the plant. The motion-detection code is adapted from Daniel Shiffman's Coding Train example.
 
-See relevant pdf to explain different projects and how to setup.
+**You need:** a laptop with [Processing](https://processing.org/) and its Video library, a phone with a webcam app (the tutorial uses EpocCam on iPhone; Android phones, DSLRs or any webcam also work), and a tripod.
+
+**Tuning:**
+- Motion sensitivity is the `15` in `if (abs(lerpXstored-lerpX) > 15)` (around line 113); raise it to make the trap less sensitive.
+- How many detections it takes before a frame is saved is set by `camCount % 2` a few lines below.
+- The sketch selects the camera with `cameras[31]`. Run it once, look at the printed camera list, and change the index to match your phone.
+- Tie the flower stem to a cane so wind doesn't trigger it.
+
+## 2. CO₂ knock-out pot
+
+<img src="docs/knockout-pot.jpg" width="35%">
+
+Made from a bicycle CO₂ pump, the valve from an old inner tube and a small clear plastic pot. Released very slowly, the CO₂ knocks an insect out for about 30–60 seconds, long enough for close-up photos. Some groups (for example flies) are more fragile than others, and repeated doses on the same insect should be avoided. Full build steps and handling notes are in the PDF.
+
+## 3. Augmented reality with biological recording
+
+<img src="docs/ar-marker.jpg" width="30%">
+
+A small hand-drawn marker placed in the scene acts as an anchor for an AR overlay, built in Spark AR (`ARqueen/` and `basicTarget/` are the Spark AR projects, `ARqueen/qe2.mov` is a screen recording of it working).
+
+> **Note:** Meta discontinued Spark AR in 2025, so this project is kept as documentation of the method rather than something you can still build as-is.
+
+---
+
+## Repository contents
+
+```
+phoneCameraTrap.pde      Processing sketch for the camera trap
+ARqueen/                 Spark AR project, 3D models, textures and demo video
+basicTarget/             Minimal Spark AR marker-tracking project
+*.pdf                    Step-by-step tutorials for each project
+docs/                    Images used in this README
+```
+
+## Credits
+
+Made by Sam Rees during the Pollinator residency at the JRC Makerspace, EU Science Hub, 2021.
