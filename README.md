@@ -30,7 +30,7 @@ A phone on a tripod points at a flower and streams to a laptop as a webcam. A Pr
 
 <img src="docs/knockout-pot.jpg" width="30%">
 
-*The first, rough prototype: it works, but it was put together quickly from what was to hand.*
+*The first, rough prototype.*
 
 Made from a bicycle CO₂ pump, the valve from an old inner tube and a small clear plastic pot. Released very slowly, the CO₂ knocks an insect out for about 30–60 seconds, long enough for close-up photos. Some groups (for example flies) are more fragile than others, and repeated doses on the same insect should be avoided. Full build steps and handling notes are in the PDF.
 
