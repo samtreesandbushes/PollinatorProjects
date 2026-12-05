@@ -40,6 +40,12 @@ A small hand-drawn marker placed in the scene acts as an anchor for an AR overla
 
 > **Note:** Meta discontinued Spark AR in 2025, so this project is kept as documentation of the method rather than something you can still build as-is.
 
+### Selfies with pollinators
+
+<img src="docs/pollinator-selfie-finger.jpg" width="35%">
+
+Alongside the AR markers, the residency played with the idea of taking selfies *with* pollinators: drawing a face on a fingertip and letting an insect land on it, or using AR to drop a portrait into the frame beside a bug on a flower. A light-hearted way to get people looking closely at insects and photographing them well enough to identify.
+
 ---
 
 ## Repository contents
