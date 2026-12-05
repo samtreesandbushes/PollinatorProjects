@@ -42,9 +42,11 @@ A small hand-drawn marker placed in the scene acts as an anchor for an AR overla
 
 ### Selfies with pollinators
 
-<img src="docs/pollinator-selfie-finger.jpg" width="35%">
+<img src="docs/pollinator-selfie-finger.jpg" width="30%"> <img src="docs/pollinator-selfie-ar.jpg" width="62%">
 
 Alongside the AR markers, the residency played with the idea of taking selfies *with* pollinators: drawing a face on a fingertip and letting an insect land on it, or using AR to drop a portrait into the frame beside a bug on a flower. A light-hearted way to get people looking closely at insects and photographing them well enough to identify.
+
+*The David Bowie portrait in the AR test, and any other celebrity images in the project files (such as the Queen in `ARqueen/`), belong to their owners and are not covered by this repository's licence.*
 
 ---
 
