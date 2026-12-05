@@ -34,8 +34,6 @@ Made from a bicycle CO₂ pump, the valve from an old inner tube and a small cle
 
 ## 3. Augmented reality with biological recording
 
-<img src="docs/ar-marker.jpg" width="30%">
-
 A small hand-drawn marker placed in the scene acts as an anchor for an AR overlay, built in Spark AR (`ARqueen/` and `basicTarget/` are the Spark AR projects, `ARqueen/qe2.mov` is a screen recording of it working).
 
 > **Note:** Meta discontinued Spark AR in 2025, so this project is kept as documentation of the method rather than something you can still build as-is.
